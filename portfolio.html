@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Distilleries and Portfolio Overview | Cask &amp; Charter</title>
+<meta name="description" content="Explore Scottish whisky regions, styles, wood types, and maturity stages. Request the current bonded allocation list for live availability.">
+<link rel="canonical" href="https://www.caskandcharter.com/portfolio">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cask &amp; Charter">
+<meta property="og:title" content="Distilleries and Portfolio Overview | Cask &amp; Charter">
+<meta property="og:description" content="Interactive Scottish whisky region explorer covering style, wood type, and maturity stage. No live stock prices are published on this page.">
+<meta property="og:url" content="https://www.caskandcharter.com/portfolio">
+<meta property="og:image" content="https://www.caskandcharter.com/assets/images/warehouse/red-rack-cask.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/images/cask-and-charter-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav id="main-nav">
+  <a class="nav-brand" href="/">
+    <img class="nav-crest" src="/assets/images/logo-crest.png" alt="Cask and Charter crest" width="44" height="44">
+    <span class="nav-brand-copy"><span class="nav-brand-name">Cask &amp; Charter</span><span class="nav-brand-sub">Whisky Cask Ownership</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/warehouse">Warehouse</a></li>
+    <li><a href="/cask-journey">Cask Journey</a></li>
+    <li><a class="on" href="/portfolio">Portfolio</a></li>
+    <li><a href="/faq">FAQ</a></li>
+    <li><a href="/enquire">Enquire</a></li>
+  </ul>
+  <div class="nav-end"><a class="nav-enquire" href="/enquire">Private Enquiry</a></div>
+  <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="/">Home</a><a href="/warehouse">Warehouse</a><a href="/cask-journey">Cask Journey</a><a href="/portfolio">Portfolio</a><a href="/faq">FAQ</a><a href="/enquire">Enquire</a>
+  <a class="mobile-book-btn" href="/enquire">Private Enquiry</a>
+</div>
+<main id="main">
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:linear-gradient(to right,rgba(26,26,40,.95) 40%,rgba(26,26,40,.55) 100%),url('/assets/images/warehouse/red-rack-cask.jpg');"></div>
+  <div class="page-hero-inner">
+    <span class="t-eyebrow">Distilleries and Portfolio</span>
+    <h1 class="t-display">Scottish Regions, Styles, and Wood</h1>
+    <p>An educational overview of what Cask and Charter sources. This page does not list live stock or prices.</p>
+  </div>
+</div>
+<section class="section">
+  <div class="wrap">
+    <div class="page-risk">
+      <p>Important Risk Warning: Scotch whisky casks are unregulated, illiquid tangible alternative assets not regulated by the Financial Conduct Authority (FCA) and not covered by the Financial Services Compensation Scheme (FSCS) or the Financial Ombudsman Service (FOS). Past performance is not a reliable indicator of future results. The value of a cask can fall as well as rise, capital is at risk, and exit values and timescales are not guaranteed. Information on this website is for general information only and does not constitute regulated financial, investment, or tax advice.</p>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="t-eyebrow">Region Explorer</span>
+      <h2 class="t-h2">Filter by Region, Style, Wood, and Maturity</h2>
+      <p>These cards describe typical regional character and sourcing interests. They are not offers for sale. Request the current bonded allocation list for availability.</p>
+    </div>
+    <div class="region-tabs filter-tabs">
+      <button class="filter-tab on" type="button" data-region="all">All Regions</button>
+      <button class="filter-tab" type="button" data-region="speyside">Speyside</button>
+      <button class="filter-tab" type="button" data-region="highland">Highland</button>
+      <button class="filter-tab" type="button" data-region="islay">Islay</button>
+      <button class="filter-tab" type="button" data-region="lowland">Lowland</button>
+      <button class="filter-tab" type="button" data-region="campbeltown">Campbeltown</button>
+    </div>
+    <div class="portfolio-filters">
+      <div class="form-group">
+        <label for="filter-style">Style</label>
+        <select id="filter-style">
+          <option value="all">All styles</option>
+          <option value="fruity">Fruity and elegant</option>
+          <option value="coastal">Coastal and maritime</option>
+          <option value="peated">Peated</option>
+          <option value="light">Light and grassy</option>
+          <option value="robust">Robust and oily</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="filter-wood">Wood type</label>
+        <select id="filter-wood">
+          <option value="all">All wood types</option>
+          <option value="sherry">Sherry oak</option>
+          <option value="bourbon">Bourbon oak</option>
+          <option value="french">French oak</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="filter-stage">Maturity stage</label>
+        <select id="filter-stage">
+          <option value="all">All stages</option>
+          <option value="young">Young, under 8 years</option>
+          <option value="mid">Maturing, 8 to 15 years</option>
+          <option value="aged">Aged, 16 years and older</option>
+        </select>
+      </div>
+    </div>
+    <div class="card-grid" id="portfolio-grid">
+      <article class="portfolio-card" data-region="speyside" data-style="fruity" data-wood="sherry" data-stage="mid">
+        <span class="t-eyebrow">Speyside</span>
+        <h3>Sherry seasoned Speyside</h3>
+        <div class="chip-row"><span class="chip">Fruity and elegant</span><span class="chip">Sherry oak</span><span class="chip">Maturing</span></div>
+        <p>Speyside is often associated with orchard fruit, honey, and a rounded palate. First fill sherry butts can add dried fruit and spice as the spirit rests.</p>
+      </article>
+      <article class="portfolio-card" data-region="speyside" data-style="fruity" data-wood="bourbon" data-stage="young">
+        <span class="t-eyebrow">Speyside</span>
+        <h3>Bourbon oak Speyside</h3>
+        <div class="chip-row"><span class="chip">Fruity and elegant</span><span class="chip">Bourbon oak</span><span class="chip">Young</span></div>
+        <p>Younger Speyside spirit in bourbon wood often shows vanilla, citrus, and a lighter oak influence while the cask is still early in its life.</p>
+      </article>
+      <article class="portfolio-card" data-region="highland" data-style="coastal" data-wood="bourbon" data-stage="mid">
+        <span class="t-eyebrow">Highland</span>
+        <h3>Coastal Highland hogsheads</h3>
+        <div class="chip-row"><span class="chip">Coastal and maritime</span><span class="chip">Bourbon oak</span><span class="chip">Maturing</span></div>
+        <p>Highland is a wide region. Coastal warehouses can lend a saline edge, while bourbon hogsheads often keep the spirit bright and structured.</p>
+      </article>
+      <article class="portfolio-card" data-region="highland" data-style="robust" data-wood="french" data-stage="aged">
+        <span class="t-eyebrow">Highland</span>
+        <h3>French oak Highland parcels</h3>
+        <div class="chip-row"><span class="chip">Robust and oily</span><span class="chip">French oak</span><span class="chip">Aged</span></div>
+        <p>Older Highland spirit in French oak can develop a firmer tannin and spice profile. Each parcel still needs its own gauge and tasting notes.</p>
+      </article>
+      <article class="portfolio-card" data-region="islay" data-style="peated" data-wood="bourbon" data-stage="mid">
+        <span class="t-eyebrow">Islay</span>
+        <h3>Peated Islay bourbon casks</h3>
+        <div class="chip-row"><span class="chip">Peated</span><span class="chip">Bourbon oak</span><span class="chip">Maturing</span></div>
+        <p>Islay is known for peat smoke, sea spray, and medicinal notes. Bourbon wood can leave more of the distillate character visible as the cask matures.</p>
+      </article>
+      <article class="portfolio-card" data-region="islay" data-style="peated" data-wood="sherry" data-stage="aged">
+        <span class="t-eyebrow">Islay</span>
+        <h3>Sherried Islay butts</h3>
+        <div class="chip-row"><span class="chip">Peated</span><span class="chip">Sherry oak</span><span class="chip">Aged</span></div>
+        <p>Older peated spirit in sherry wood can combine smoke with dried fruit. These casks are distinctive and buyer appetite can be specialised.</p>
+      </article>
+      <article class="portfolio-card" data-region="lowland" data-style="light" data-wood="bourbon" data-stage="young">
+        <span class="t-eyebrow">Lowland</span>
+        <h3>Light Lowland spirit</h3>
+        <div class="chip-row"><span class="chip">Light and grassy</span><span class="chip">Bourbon oak</span><span class="chip">Young</span></div>
+        <p>Lowland whisky is often lighter, with grass, citrus, and a gentle malt character. Younger casks can suit owners who want a longer maturation path.</p>
+      </article>
+      <article class="portfolio-card" data-region="lowland" data-style="light" data-wood="french" data-stage="mid">
+        <span class="t-eyebrow">Lowland</span>
+        <h3>Lowland French oak</h3>
+        <div class="chip-row"><span class="chip">Light and grassy</span><span class="chip">French oak</span><span class="chip">Maturing</span></div>
+        <p>French oak can add structure to a lighter Lowland spirit. The result depends on toast level, fill history, and warehouse conditions.</p>
+      </article>
+      <article class="portfolio-card" data-region="campbeltown" data-style="robust" data-wood="bourbon" data-stage="aged">
+        <span class="t-eyebrow">Campbeltown</span>
+        <h3>Campbeltown maritime casks</h3>
+        <div class="chip-row"><span class="chip">Robust and oily</span><span class="chip">Bourbon oak</span><span class="chip">Aged</span></div>
+        <p>Campbeltown is a small region with a briny, oily house style. Aged casks from this coast are finite and should be assessed individually.</p>
+      </article>
+      <article class="portfolio-card" data-region="campbeltown" data-style="coastal" data-wood="sherry" data-stage="mid">
+        <span class="t-eyebrow">Campbeltown</span>
+        <h3>Sherried Campbeltown</h3>
+        <div class="chip-row"><span class="chip">Coastal and maritime</span><span class="chip">Sherry oak</span><span class="chip">Maturing</span></div>
+        <p>Sherry wood can round Campbeltown spirit without removing its coastal signature. Availability is never assumed from this overview.</p>
+      </article>
+    </div>
+    <div class="info-band">
+      <p><strong style="color:var(--dark);">Current availability.</strong> This overview is educational. Cask and Charter does not publish live stock prices here, and no card should be read as a cask currently offered for purchase. Request the current bonded allocation list by private enquiry.</p>
+    </div>
+  </div>
+</section>
+<section class="section grey">
+  <div class="wrap cta-band">
+    <span class="t-eyebrow">Private List</span>
+    <h2 class="t-h2">Request the Current Bonded Allocation List</h2>
+    <p>Share your regional interest, preferred wood, and horizon. We will reply with current information if a suitable cask can be offered.</p>
+    <div class="cta-btns">
+      <a class="btn btn-rg" href="/enquire">Request the List</a>
+      <a class="btn btn-outline-dark" href="/warehouse">View Warehouse Photographs</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <img class="footer-crest" src="/assets/images/logo-crest.png" alt="Cask and Charter crest" width="52" height="52">
+          <div><span class="footer-brand-name">Cask &amp; Charter</span><span class="footer-brand-sub">Whisky Cask Ownership</span></div>
+        </div>
+        <p class="footer-blurb">Physical Scotch whisky casks. HMRC bonded storage. Clear ownership records.</p>
+      </div>
+      <div class="footer-col"><h5>Explore</h5><ul><li><a href="/">Home</a></li><li><a href="/warehouse">Warehouse</a></li><li><a href="/cask-journey">Cask Journey</a></li><li><a href="/portfolio">Portfolio</a></li></ul></div>
+      <div class="footer-col"><h5>Client</h5><ul><li><a href="/faq">FAQ</a></li><li><a href="/enquire">Private Enquiry</a></li><li><a href="mailto:info@caskandcharter.com">info@caskandcharter.com</a></li></ul></div>
+      <div class="footer-col"><h5>Legal</h5><ul><li><a href="/faq">Ownership FAQ</a></li><li><a href="/portfolio">Risk Information</a></li></ul></div>
+    </div>
+  </div>
+  <div class="footer-risk">
+    <div class="risk-warning">Important Risk Warning: Scotch whisky casks are unregulated, illiquid tangible alternative assets not regulated by the Financial Conduct Authority (FCA) and not covered by the Financial Services Compensation Scheme (FSCS) or the Financial Ombudsman Service (FOS). Past performance is not a reliable indicator of future results. The value of a cask can fall as well as rise, capital is at risk, and exit values and timescales are not guaranteed. Information on this website is for general information only and does not constitute regulated financial, investment, or tax advice.</div>
+  </div>
+  <div class="footer-bottom"><p class="footer-legal">&copy; 2026 Cask &amp; Charter. All rights reserved.</p></div>
+</footer>
+<a class="float-enquire" href="/enquire"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Enquire</a>
+<script src="/assets/js/site.js"></script>
+</body>
+</html>
