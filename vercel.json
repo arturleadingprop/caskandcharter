@@ -1,15 +1,14 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "cask-and-charter.html",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/cask-and-charter.html"
-    }
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/warehouse", "destination": "/warehouse.html" },
+    { "source": "/cask-journey", "destination": "/cask-journey.html" },
+    { "source": "/portfolio", "destination": "/portfolio.html" },
+    { "source": "/faq", "destination": "/faq.html" },
+    { "source": "/enquire", "destination": "/enquire.html" },
+    { "source": "/cask-and-charter", "destination": "/index.html" },
+    { "source": "/cask-and-charter.html", "destination": "/index.html" }
   ]
 }

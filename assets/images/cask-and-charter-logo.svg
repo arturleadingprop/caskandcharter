@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Cask and Charter">
+  <defs>
+    <linearGradient id="rgLogo" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8c4a4"/>
+      <stop offset="50%" stop-color="#c99070"/>
+      <stop offset="100%" stop-color="#a06848"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="46" stroke="url(#rgLogo)" stroke-width="2.5"/>
+  <circle cx="50" cy="50" r="37" stroke="url(#rgLogo)" stroke-width="1.4" opacity=".55"/>
+  <path d="M32 26 L40 26 L40 68 L68 68 L68 76 L32 76 Z" fill="url(#rgLogo)"/>
+  <path d="M38 33 L44 33 L44 62 L62 62 L62 68 L38 68 Z" fill="url(#rgLogo)" opacity=".28"/>
+</svg>
